@@ -1,0 +1,2 @@
+Conclusiones:
+Regularmente escogería YOLO para proyectos en tiempo real, porque cuenta con una velocidad superior (Al menos en el caso de prueba presentó 0.3063 segundos en mi CPU), a diferencia de SSD300 que presentó 0.3538 segundos, en video la diferencia puede presentar la diferencia a causa de los frames por minuto. Sin embargo la elección depende también del contexto del proyecto.
